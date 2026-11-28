@@ -1,8 +1,8 @@
 {
-  "upstream": "40f4ce5778e6cc93e3606c3079bf8cf13a0c4d04",
-  "sha256_pdf": "bfedcf1e23a0336b0523f92dac20d6485a07e0b57ce40f873fb1a7f9149607df",
-  "sha256_latex": "931f75b638ec696150fa147d3ae82ae77a1a830122a35de2194e65846e9a266d",
-  "pages": 628,
+  "upstream": "0774c4ff13fb294f66408d6366e94add473f12a5",
+  "sha256_pdf": "1224ca021a9a940c490bb31f3fdae6cc213c587ed29ecdaf353f339d7db7b4b0",
+  "sha256_latex": "7e94a970c888fd6e9e5e36ca56ddec0369a013236e824d694558b31969dbd530",
+  "pages": 631,
   "font": "PT Serif",
   "markdown_link_issues": 0,
   "chapters": {
@@ -19,10 +19,10 @@
     },
     "chapter1": {
       "original": "book/chapter1.md",
-      "blob": "fa366d400783f4a675f429f4927ea35272c6798f",
-      "source_sha256": "d8f12d7b0840cbd3f5da1e0cb03794859e6612c71163a69242fb5d14d5a347e7",
+      "blob": "b3a14c1b9681d520bed3efe59a2cccf10c69e7d1",
+      "source_sha256": "67256a8e0174dca81f67cd0940230c1f5b92f681998957e895cba817fb2d4c0d",
       "verified_sha256": "e4e5d33ea73c249298a1539e7abe58e9d52e86278af290eff440b710eb49855c",
-      "edition_sha256": "14b85b6dafc40b86b9f0b5e6846bec6f83d05785feb9a556ac68ca7e633b151b",
+      "edition_sha256": "a94e4ab0b217d07d888f85f193734a0d38fe2a7a2af72ed2ca6a1e74340bf5c4",
       "verified_chunks": 17,
       "figures": 7,
       "experiments": [
@@ -81,10 +81,10 @@
     },
     "chapter4": {
       "original": "book/chapter4.md",
-      "blob": "81b8b94e1a44afa06a991d3992dcc50db753c719",
-      "source_sha256": "a82746984ae42f07f9e454fbf76656d8a9ccbda64281823d96af37a153a5f9f0",
+      "blob": "db1e1438f63939c3bdaa7924e04aabe9c02075df",
+      "source_sha256": "15457bf736d48a3d79091fd7862baf08ba63cc3849b340dcc1fb1df331710210",
       "verified_sha256": "2b2b3bcc4cc628d03e36640a7a1d01c86aafad7d63def923d67134f961bf03bf",
-      "edition_sha256": "cba6941fc11e5f4af54a31f7cf7c9ef7618387bf1ba0d90da01ebeae7bafceef",
+      "edition_sha256": "bf8ffdcfd4b1587def32f250f4341292fe1259d64fd03b55f80514b19e117e1e",
       "verified_chunks": 10,
       "figures": 4,
       "experiments": [
@@ -231,10 +231,10 @@
     },
     "chapter10": {
       "original": "book/chapter10.md",
-      "blob": "8e24de333ff4845270c461ceabd9f70d81148870",
-      "source_sha256": "0031ca57c9be6f4b2545845d22abfb3d5cb3bb3da9497334eaaebc8abf354fde",
+      "blob": "7e76fa6e89c5cb3b91e1cd7df34fa59ee25588e1",
+      "source_sha256": "c719a958ffa862ca6190b34568fe2171b356f9d8ea5219616e0f94367cd7b363",
       "verified_sha256": "ecee8b3b9d87d1cb6e1876a14dcee6e82a2dfce9add4b44435bde85c14623294",
-      "edition_sha256": "09eb3456d735a62e7a5bb40b40dff928356662b785863613536b3b28ee9c2263",
+      "edition_sha256": "3826db6cad6e4fc64a452e12cd75cc3f756d22e7e2bd43c382c039e90ed8823a",
       "verified_chunks": 16,
       "figures": 11,
       "experiments": [
@@ -249,10 +249,10 @@
     },
     "afterword": {
       "original": "book/afterword.md",
-      "blob": "0c1be3dabedbdec676b5eac4480651fd3263bec3",
-      "source_sha256": "1ae658de48bcb6a47722b89ac27c149016312048b3a57e88858f3921b38875be",
+      "blob": "216e2a2688d1146e795c0d0c8be93374ec6d02b9",
+      "source_sha256": "01d5ce2b881f5da68f6c39480b40f9c59b5445b83ec64eebe166eb3c2409f1ca",
       "verified_sha256": "1060a41a7f8fbf812f704f846459f4d20bda69a86b6150df315b9087533b7b1e",
-      "edition_sha256": "43954973fe8823db65f50cc008c75122ebee1ef466e1816b0dd923202a5ae50d",
+      "edition_sha256": "6780bd0b87c03aea2bf24cb263d82c13553bd49f5d76ddc2dbdff9102cf77b21",
       "verified_chunks": 3,
       "figures": 0,
       "experiments": [],
@@ -392,7 +392,7 @@
   "typeset_input": "typeset/book.tex",
   "build_notes": "Из каталога с book.tex: поместить в images/revised растровую иллюстрацию PNG и PDF-копии SVG из book/images/revised (rsvg-convert --format=pdf); добавить book/vendor/elegantbook в TEXINPUTS. Три прохода xelatex. Используются системные шрифты PT Serif и DejaVu. Для иероглифов примера в главе 6 нужен также шрифт CJK; контрольная сборка использует Droid Sans Fallback.",
   "verification_base_upstream": "f36d57f515ddc93867e45f23ce34fe4165335ff8",
-  "sync_note": "Отчёты *.manifest.json описывают полную сверку базовой редакции f36d57f5. Изменения синхронизированы по PR 1254; контрольные суммы опубликованных файлов и оригинала приведены ниже. Новая сплошная сверка не заявляется.",
+  "sync_note": "Отчёты *.manifest.json описывают сплошную сверку базовой редакции f36d57f5. После синхронизации PR 1254 и редакторской вычитки 40f4ce57 переведена разница до 0774c4ff в главах 1, 4, 10 и послесловии. Новая сплошная сверка неизменённых глав не заявляется.",
   "translation_revision": {
     "base": "69530e3a",
     "source": "40f4ce5778e6cc93e3606c3079bf8cf13a0c4d04",
