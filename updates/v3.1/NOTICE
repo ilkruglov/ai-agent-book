@@ -5,8 +5,8 @@ AI-агенты изнутри: принципы проектирования и
 «深入理解 AI Agent：设计原理与工程实践».
 
 Upstream: https://github.com/bojieli/ai-agent-book
-Source commit: 0774c4ff13fb294f66408d6366e94add473f12a5
-Source version: post-v3.1, pinned at 0774c4ff
+Source commit: b8cdc9c0470836bb1e78514baeb52d831597a6ef
+Source version: post-v3.1, pinned at b8cdc9c0
 
 Изменения включают прямой перевод с китайского на русский, редакторскую
 проверку, локализацию иллюстраций, адаптацию их вёрстки и PDF-сборки.

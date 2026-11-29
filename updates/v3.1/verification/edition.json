@@ -1,8 +1,8 @@
 {
-  "upstream": "0774c4ff13fb294f66408d6366e94add473f12a5",
-  "sha256_pdf": "1224ca021a9a940c490bb31f3fdae6cc213c587ed29ecdaf353f339d7db7b4b0",
-  "sha256_latex": "7e94a970c888fd6e9e5e36ca56ddec0369a013236e824d694558b31969dbd530",
-  "pages": 631,
+  "upstream": "b8cdc9c0470836bb1e78514baeb52d831597a6ef",
+  "sha256_pdf": "7ad67053fdacdf40cf022822f4c0b61c77d33a1271074c619dee07c1d548d716",
+  "sha256_latex": "88c5291143f511808b89aceba16bc34076411988331299dcfc7655eca21e0873",
+  "pages": 632,
   "font": "PT Serif",
   "markdown_link_issues": 0,
   "chapters": {
@@ -98,10 +98,10 @@
     },
     "chapter5": {
       "original": "book/chapter5.md",
-      "blob": "2ddd8af995d74477b1f227429dbc962c8f2c86be",
-      "source_sha256": "b99d6f9d8e7e95834e360ba377b0cb195afdb4d6f807d68b5d6d5f3372b8ec80",
+      "blob": "5971ef5058a086eacd0b6c625b5288666651ac60",
+      "source_sha256": "6c785a7dbc997ba4dd92e0f64513e0540f0d256f05be857cdf920235381e5c39",
       "verified_sha256": "b091cbf04c1645f9b6ca83686f0413e16001d93200ed327298078b71948e67d9",
-      "edition_sha256": "069aeb64320abe99a4bce6a8609dac1c6bd65437ac190bd9c0eedb97c94bad05",
+      "edition_sha256": "201c58dc9a48994acc9f2e599152b7d8ff5c54097d87a9acdd5bcc34734c9c3c",
       "verified_chunks": 20,
       "figures": 11,
       "experiments": [
@@ -120,7 +120,8 @@
         "5-13",
         "5-14",
         "5-15",
-        "5-16"
+        "5-16",
+        "5-17"
       ],
       "editorial_notes": 1
     },
@@ -263,7 +264,7 @@
       "blob": "a41a7be3a56b8fb0034d4f39afbdbde48c4f32d7",
       "source_sha256": "01f25710c5a3bc1fe29e7d31f6a45206916a472afaf82b848393368af8dde8f2",
       "verified_sha256": "d98666c8a3470932f0905b35d250b06a46ba1b724a8c7b71678b306f3dbba598",
-      "edition_sha256": "e0a13b04fec92a9c1556e300572ab6ee4aec2ea58af65bc238ca9efbafc8d78b",
+      "edition_sha256": "e5bb6396d7268822d6f54c5e2bc82240a01788093f40158a16f159f5c4dc3e9c",
       "verified_chunks": 11,
       "figures": 0,
       "experiments": [],
@@ -392,7 +393,7 @@
   "typeset_input": "typeset/book.tex",
   "build_notes": "Из каталога с book.tex: поместить в images/revised растровую иллюстрацию PNG и PDF-копии SVG из book/images/revised (rsvg-convert --format=pdf); добавить book/vendor/elegantbook в TEXINPUTS. Три прохода xelatex. Используются системные шрифты PT Serif и DejaVu. Для иероглифов примера в главе 6 нужен также шрифт CJK; контрольная сборка использует Droid Sans Fallback.",
   "verification_base_upstream": "f36d57f515ddc93867e45f23ce34fe4165335ff8",
-  "sync_note": "Отчёты *.manifest.json описывают сплошную сверку базовой редакции f36d57f5. После синхронизации PR 1254 и редакторской вычитки 40f4ce57 переведена разница до 0774c4ff в главах 1, 4, 10 и послесловии. Новая сплошная сверка неизменённых глав не заявляется.",
+  "sync_note": "Отчёты *.manifest.json описывают сплошную сверку базовой редакции f36d57f5. После синхронизации PR 1254 и редакторской вычитки 40f4ce57 переведена разница до 0774c4ff в главах 1, 4, 10 и послесловии. Новая сплошная сверка неизменённых глав не заявляется. Затем синхронизированы глава 5 и вопросы главы 9 в справочных ответах по b8cdc9c0.",
   "translation_revision": {
     "base": "69530e3a",
     "source": "40f4ce5778e6cc93e3606c3079bf8cf13a0c4d04",
