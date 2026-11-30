@@ -1,7 +1,7 @@
 {
   "upstream": "b8cdc9c0470836bb1e78514baeb52d831597a6ef",
-  "sha256_pdf": "7ad67053fdacdf40cf022822f4c0b61c77d33a1271074c619dee07c1d548d716",
-  "sha256_latex": "88c5291143f511808b89aceba16bc34076411988331299dcfc7655eca21e0873",
+  "sha256_pdf": "f514916f1f61752a8087901a509fbad157bfdc86fa91bcb62299e2fc68e3a4a3",
+  "sha256_latex": "71c87fa5c6e709ce76b4be9db679067303e7fd555f8a21b996be7512bace0ad4",
   "pages": 632,
   "font": "PT Serif",
   "markdown_link_issues": 0,
@@ -22,7 +22,7 @@
       "blob": "b3a14c1b9681d520bed3efe59a2cccf10c69e7d1",
       "source_sha256": "67256a8e0174dca81f67cd0940230c1f5b92f681998957e895cba817fb2d4c0d",
       "verified_sha256": "e4e5d33ea73c249298a1539e7abe58e9d52e86278af290eff440b710eb49855c",
-      "edition_sha256": "a94e4ab0b217d07d888f85f193734a0d38fe2a7a2af72ed2ca6a1e74340bf5c4",
+      "edition_sha256": "bf1432efa04f2ae4f69f09470712c6b38fa69f3d4c8e6445d32ef90c9a3f6fb8",
       "verified_chunks": 17,
       "figures": 7,
       "experiments": [
@@ -84,7 +84,7 @@
       "blob": "db1e1438f63939c3bdaa7924e04aabe9c02075df",
       "source_sha256": "15457bf736d48a3d79091fd7862baf08ba63cc3849b340dcc1fb1df331710210",
       "verified_sha256": "2b2b3bcc4cc628d03e36640a7a1d01c86aafad7d63def923d67134f961bf03bf",
-      "edition_sha256": "bf8ffdcfd4b1587def32f250f4341292fe1259d64fd03b55f80514b19e117e1e",
+      "edition_sha256": "476ea9b6c251240224391f4a2325eba88e5a3144948d1bd493528d2f984b0d5a",
       "verified_chunks": 10,
       "figures": 4,
       "experiments": [
@@ -101,7 +101,7 @@
       "blob": "5971ef5058a086eacd0b6c625b5288666651ac60",
       "source_sha256": "6c785a7dbc997ba4dd92e0f64513e0540f0d256f05be857cdf920235381e5c39",
       "verified_sha256": "b091cbf04c1645f9b6ca83686f0413e16001d93200ed327298078b71948e67d9",
-      "edition_sha256": "201c58dc9a48994acc9f2e599152b7d8ff5c54097d87a9acdd5bcc34734c9c3c",
+      "edition_sha256": "d8af1eed307ed93936830fed1c5f6dec9b8e404d63621d3b0e7df7a91da192f2",
       "verified_chunks": 20,
       "figures": 11,
       "experiments": [
@@ -214,7 +214,7 @@
       "blob": "07645d0763a817a8533029039b590d341845cc70",
       "source_sha256": "47637ca037779709bc8c06f3cbc26cf4e2fb7831eb4e277a2cf9053d531e57ac",
       "verified_sha256": "5a41cf160482471c6a95ebc0ec039b973c603349407fa5e98b9016081d8c57d0",
-      "edition_sha256": "005de25307792dad0e337de7bf5b2d1844b63060fd00c82f759c678de11502a0",
+      "edition_sha256": "4d975bb8886e3607efde8fd2a1fb5dfd5c6c955d21be882a4168c3f78bd6ec80",
       "verified_chunks": 14,
       "figures": 5,
       "experiments": [
@@ -235,7 +235,7 @@
       "blob": "7e76fa6e89c5cb3b91e1cd7df34fa59ee25588e1",
       "source_sha256": "c719a958ffa862ca6190b34568fe2171b356f9d8ea5219616e0f94367cd7b363",
       "verified_sha256": "ecee8b3b9d87d1cb6e1876a14dcee6e82a2dfce9add4b44435bde85c14623294",
-      "edition_sha256": "3826db6cad6e4fc64a452e12cd75cc3f756d22e7e2bd43c382c039e90ed8823a",
+      "edition_sha256": "1f417a3d464de46e59c9d15b1e2a46e84618aa36483a40908c3782ccff5cbaee",
       "verified_chunks": 16,
       "figures": 11,
       "experiments": [
@@ -253,7 +253,7 @@
       "blob": "216e2a2688d1146e795c0d0c8be93374ec6d02b9",
       "source_sha256": "01d5ce2b881f5da68f6c39480b40f9c59b5445b83ec64eebe166eb3c2409f1ca",
       "verified_sha256": "1060a41a7f8fbf812f704f846459f4d20bda69a86b6150df315b9087533b7b1e",
-      "edition_sha256": "6780bd0b87c03aea2bf24cb263d82c13553bd49f5d76ddc2dbdff9102cf77b21",
+      "edition_sha256": "4d16869c3c9affa5c0d23e016ad39df0f447c66200335cebda1d63cf50f28d86",
       "verified_chunks": 3,
       "figures": 0,
       "experiments": [],
@@ -264,7 +264,7 @@
       "blob": "a41a7be3a56b8fb0034d4f39afbdbde48c4f32d7",
       "source_sha256": "01f25710c5a3bc1fe29e7d31f6a45206916a472afaf82b848393368af8dde8f2",
       "verified_sha256": "d98666c8a3470932f0905b35d250b06a46ba1b724a8c7b71678b306f3dbba598",
-      "edition_sha256": "e5bb6396d7268822d6f54c5e2bc82240a01788093f40158a16f159f5c4dc3e9c",
+      "edition_sha256": "14c416be9189e76a37d228083dc40022ab4252861c93032d2b9d70749e460c8d",
       "verified_chunks": 11,
       "figures": 0,
       "experiments": [],
@@ -393,11 +393,11 @@
   "typeset_input": "typeset/book.tex",
   "build_notes": "Из каталога с book.tex: поместить в images/revised растровую иллюстрацию PNG и PDF-копии SVG из book/images/revised (rsvg-convert --format=pdf); добавить book/vendor/elegantbook в TEXINPUTS. Три прохода xelatex. Используются системные шрифты PT Serif и DejaVu. Для иероглифов примера в главе 6 нужен также шрифт CJK; контрольная сборка использует Droid Sans Fallback.",
   "verification_base_upstream": "f36d57f515ddc93867e45f23ce34fe4165335ff8",
-  "sync_note": "Отчёты *.manifest.json описывают сплошную сверку базовой редакции f36d57f5. После синхронизации PR 1254 и редакторской вычитки 40f4ce57 переведена разница до 0774c4ff в главах 1, 4, 10 и послесловии. Новая сплошная сверка неизменённых глав не заявляется. Затем синхронизированы глава 5 и вопросы главы 9 в справочных ответах по b8cdc9c0.",
+  "sync_note": "Отчёты *.manifest.json описывают сплошную сверку базовой редакции f36d57f5. После синхронизации PR 1254 и редакторской вычитки 40f4ce57 переведена разница до 0774c4ff в главах 1, 4, 10 и послесловии. Новая сплошная сверка неизменённых глав не заявляется. Затем синхронизированы глава 5 и вопросы главы 9 в справочных ответах по b8cdc9c0. На той же базе выполнена точечная сверка перевода; номера строк сохранены.",
   "translation_revision": {
-    "base": "69530e3a",
-    "source": "40f4ce5778e6cc93e3606c3079bf8cf13a0c4d04",
-    "corrected_manuscript_lines": 81,
+    "base": "92f819de",
+    "source": "b8cdc9c0470836bb1e78514baeb52d831597a6ef",
+    "corrected_manuscript_lines": 46,
     "line_numbers_preserved": true,
     "editorial_notes": 9
   }
