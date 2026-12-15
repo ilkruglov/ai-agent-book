@@ -36,4 +36,4 @@
 
 Издание содержит редакционные уточнения: отступления от авторского смысла помечены «Уточнение русского издания» с пояснением и источником; новые отступления также должны сопровождаться такой пометкой.
 
-[Оригинальная книга](https://github.com/bojieli/ai-agent-book/tree/b8cdc9c0470836bb1e78514baeb52d831597a6ef) · Автор: Bojie Li · [Лицензия Apache 2.0](LICENSE) · [Атрибуция](updates/v3.1/NOTICE)
+[Оригинальная книга](https://github.com/bojieli/ai-agent-book/tree/2531d2b58129fb6d625ddcb6f924e068b8fcd076) · Автор: Bojie Li · [Лицензия Apache 2.0](LICENSE) · [Атрибуция](updates/v3.1/NOTICE)
