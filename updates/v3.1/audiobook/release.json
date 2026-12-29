@@ -1,0 +1,119 @@
+{
+  "edition": "Русский перевод: community edition — аудиоадаптация 3.1",
+  "synthetic_voice": true,
+  "voice": "Artem Lebedev — Captivating and Engaging",
+  "model": "eleven_v4",
+  "total_duration_seconds": 102435.213061,
+  "archive": {
+    "file": "AI-Agents-3.1-RU.zip",
+    "bytes": 1638976954,
+    "sha256": "ad88b849ed58921983a541c5111b004e64ea8de9f321d0ad54ba050ab7c89ca7",
+    "url": "https://github.com/ilkruglov/ai-agent-book/releases/download/audiobook-v3.1/AI-Agents-3.1-RU.zip"
+  },
+  "files": [
+    {
+      "file": "00-Introduction.mp3",
+      "title": "Предисловие",
+      "bytes": 22718635,
+      "duration_seconds": 1419.859592,
+      "sha256": "ba510ecf99f322ec73df10853fcae1ae98e052b90781d6626adcba36870438c8",
+      "url": "https://github.com/ilkruglov/ai-agent-book/releases/download/audiobook-v3.1/00-Introduction.mp3"
+    },
+    {
+      "file": "01-Agent-Foundations.mp3",
+      "title": "Глава первая. Введение в ИИ-агентов",
+      "bytes": 111635305,
+      "duration_seconds": 6977.149388,
+      "sha256": "16eb9ca78f43b0bba1e85071e9e9cc476936a91cfdba649c604d9a2c093c7b8b",
+      "url": "https://github.com/ilkruglov/ai-agent-book/releases/download/audiobook-v3.1/01-Agent-Foundations.mp3"
+    },
+    {
+      "file": "02-Context-Engineering.mp3",
+      "title": "Глава вторая. Инженерия контекста",
+      "bytes": 140661306,
+      "duration_seconds": 8791.275102,
+      "sha256": "66b85bd0a9e412af35bae8bcc34b95cc7d0e9aa3336389eeda20221d9055c428",
+      "url": "https://github.com/ilkruglov/ai-agent-book/releases/download/audiobook-v3.1/02-Context-Engineering.mp3"
+    },
+    {
+      "file": "03-Memory-and-Knowledge.mp3",
+      "title": "Глава третья. Память пользователя и база знаний",
+      "bytes": 142443512,
+      "duration_seconds": 8902.661224,
+      "sha256": "11af19e4a1791511a2032d0951daf7ec442d41d5babd45995262256fbe371d38",
+      "url": "https://github.com/ilkruglov/ai-agent-book/releases/download/audiobook-v3.1/03-Memory-and-Knowledge.mp3"
+    },
+    {
+      "file": "04-Tools.mp3",
+      "title": "Глава четвёртая. Инструменты",
+      "bytes": 105687732,
+      "duration_seconds": 6605.426939,
+      "sha256": "881c0c7ab7d0a9b5a150c2e814534a5c506449d58e985e19b8e4936c1f99699a",
+      "url": "https://github.com/ilkruglov/ai-agent-book/releases/download/audiobook-v3.1/04-Tools.mp3"
+    },
+    {
+      "file": "05-Coding-and-General-Agents.mp3",
+      "title": "Глава пятая. Агент для программирования и универсальный агент",
+      "bytes": 166097934,
+      "duration_seconds": 10381.061224,
+      "sha256": "52b2e28e5af14ba42d3e513d99b8c2a028d2f77f07111f77b392e1514527909a",
+      "url": "https://github.com/ilkruglov/ai-agent-book/releases/download/audiobook-v3.1/05-Coding-and-General-Agents.mp3"
+    },
+    {
+      "file": "06-Interaction.mp3",
+      "title": "Глава шестая. Взаимодействие: расширение пространства наблюдений и действий",
+      "bytes": 167995917,
+      "duration_seconds": 10499.683265,
+      "sha256": "d4bd50f9ebcaa866ba6f13538c641fe9e02a00e6f635f3b313ce627e3d0dee52",
+      "url": "https://github.com/ilkruglov/ai-agent-book/releases/download/audiobook-v3.1/06-Interaction.mp3"
+    },
+    {
+      "file": "07-Evaluation.mp3",
+      "title": "Глава седьмая. Оценка ИИ-агента",
+      "bytes": 175840082,
+      "duration_seconds": 10989.949388,
+      "sha256": "2fa234d2e1b2f7f47c2ce25c3343e054d4c114733b0658926a1d4bdd1dde0031",
+      "url": "https://github.com/ilkruglov/ai-agent-book/releases/download/audiobook-v3.1/07-Evaluation.mp3"
+    },
+    {
+      "file": "08-Post-Training.mp3",
+      "title": "Глава восьмая. Постобучение модели",
+      "bytes": 202074129,
+      "duration_seconds": 12629.577143,
+      "sha256": "05c4cb01679dc8a9d58eb787e095813ea409ff0c8185ab358cba828e2263587a",
+      "url": "https://github.com/ilkruglov/ai-agent-book/releases/download/audiobook-v3.1/08-Post-Training.mp3"
+    },
+    {
+      "file": "09-Continual-Evolution.mp3",
+      "title": "Глава девятая. Непрерывная эволюция ИИ-агента",
+      "bytes": 90515849,
+      "duration_seconds": 5657.182041,
+      "sha256": "a6337baa3c9f40833e90cca33637266a9008dd85581fc9bd955d071a9c180ae6",
+      "url": "https://github.com/ilkruglov/ai-agent-book/releases/download/audiobook-v3.1/09-Continual-Evolution.mp3"
+    },
+    {
+      "file": "10-Multi-Agent-Collaboration.mp3",
+      "title": "Глава десятая. Совместная работа нескольких ИИ-агентов",
+      "bytes": 149520828,
+      "duration_seconds": 9344.992653,
+      "sha256": "4a9e31ab682e6724178d5a69b9b86c471f5fbb88224c6d0f220f71b67cbebc67",
+      "url": "https://github.com/ilkruglov/ai-agent-book/releases/download/audiobook-v3.1/10-Multi-Agent-Collaboration.mp3"
+    },
+    {
+      "file": "11-Afterword.mp3",
+      "title": "Послесловие",
+      "bytes": 24331122,
+      "duration_seconds": 1520.64,
+      "sha256": "4127899f0b60d3b0c0addec7ca0e7e4f473278b35994c3c1aa9ebb944f5a851a",
+      "url": "https://github.com/ilkruglov/ai-agent-book/releases/download/audiobook-v3.1/11-Afterword.mp3"
+    },
+    {
+      "file": "12-Reference-Answers.mp3",
+      "title": "Справочные ответы на вопросы для размышления",
+      "bytes": 139453007,
+      "duration_seconds": 8715.755102,
+      "sha256": "e22a32113556911b92fe54ac70cc6537aa634be66bae70b228156947299a2f30",
+      "url": "https://github.com/ilkruglov/ai-agent-book/releases/download/audiobook-v3.1/12-Reference-Answers.mp3"
+    }
+  ]
+}

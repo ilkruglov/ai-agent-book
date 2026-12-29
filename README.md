@@ -6,13 +6,13 @@
 
 [Скачать книгу в PDF](https://raw.githubusercontent.com/ilkruglov/ai-agent-book/main/dist/AI-Agents-in-Depth-RU-v3.1.pdf)
 
-## Аудиокнига (издание 2.0)
+## Аудиокнига 3.1
 
-[Скачать аудиокнигу — 13 MP3, 28 часов 2 минуты](https://github.com/ilkruglov/ai-agent-book/releases/tag/audiobook-v2.0)
+[Скачать всю аудиокнигу (ZIP, 1,64 ГБ)](https://github.com/ilkruglov/ai-agent-book/releases/download/audiobook-v3.1/AI-Agents-3.1-RU.zip) · [Скачать по главам (13 MP3)](https://github.com/ilkruglov/ai-agent-book/releases/tag/audiobook-v3.1)
 
-Полная русская аудиоадаптация: введение, 10 глав, послесловие и ответы на вопросы. Схемы, таблицы и код объясняются словами; точные записи и ссылки доступны в печатной книге. Синтетическая озвучка ElevenLabs, голос «Artem Lebedev — Captivating and Engaging».
+28 часов 27 минут: предисловие, 10 глав, послесловие и ответы на вопросы для размышления. Схемы, таблицы и код объясняются словами. Формулы, листинги и ссылки можно посмотреть в PDF.
 
-Аудиокнига озвучена по изданию 2.0. Изменения редакции 3.1 и редакторские примечания доступны в печатной версии.
+Синтетическая озвучка ElevenLabs, голос «Artem Lebedev — Captivating and Engaging». [Тексты для озвучки](updates/v3.1/audiobook/scripts) · [Список файлов и контрольные суммы](updates/v3.1/audiobook/release.json)
 
 ## Читать онлайн
 
